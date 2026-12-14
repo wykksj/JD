@@ -18,14 +18,20 @@ proxies:
   type: http
   username: 06H4KQ5RQ6HSBBEJON8G3PSKMT75797JRD796EAOFJD2RQMSA520DPPTV4
 - name: 🇭🇰 香港 03
-  password: UX82473651
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 185.14.47.138
+  server: 202.146.222.29
   skip-cert-verify: true
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
-  udp: true
+  sni: www.bing.com
+  type: hysteria2
 - name: 🇭🇰 香港 04
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 192.253.229.199
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
+  type: hysteria2
+- name: 🇭🇰 香港 05
   network: tcp
   port: 443
   server: 91.199.84.134
@@ -35,27 +41,14 @@ proxies:
   type: vless
   udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: 🇭🇰 香港 05
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA
-    short-id: e34bd35bf4
-  server: vl.004.node-for-bigairport.com
-  servername: ap-east-1.console.aws.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
 - name: 🇭🇰 香港 06
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  password: UX82473651
   port: 443
-  server: 202.146.222.29
+  server: 185.14.47.138
   skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
+  sni: peaceful-lamprey.otter826.click
+  type: trojan
+  udp: true
 - name: 🇭🇰 香港 07
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -64,27 +57,6 @@ proxies:
   sni: 202.146.222.89
   type: hysteria2
 - name: 🇭🇰 香港 08
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.174
-  skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
-  type: hysteria2
-- name: 🇭🇰 香港 09
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: _XY1RYJy7ldESRspFIlpYz-Y5cE0aaqURVzst77Bw10
-    short-id: 33b081c5437fe4
-  server: vl.029.node-for-bigairport.com
-  servername: ap-east-1.console.aws.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-- name: 🇭🇰 香港 10
   password: UX82473651
   port: 443
   server: peaceful-lamprey.otter826.click
@@ -92,44 +64,21 @@ proxies:
   sni: peaceful-lamprey.otter826.click
   type: trojan
   udp: true
-- name: 🇭🇰 香港 11
+- name: 🇭🇰 香港 09
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 192.253.229.199
+  server: 202.146.222.174
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: 🇭🇰 香港 10
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
   sni: vpn-hk-004.fastervpn.world
   type: hysteria2
-- name: 🇭🇰 香港 12
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 35043
-  server: 156.245.232.239
-  type: vmess
-  udp: true
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-- name: 🇭🇰 香港 13
-  password: b0917015b656b3dd2286b5633af0c5c1
-  port: 50160
-  server: 31.57.248.176
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-- name: 🇭🇰 香港 14
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 35193
-  reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: e8daed2d
-  server: hk3n.wxgqlfx.vip
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-- name: 🇭🇰 香港 15
+- name: 🇭🇰 香港 11
   client-fingerprint: random
   flow: xtls-rprx-vision
   network: tcp
@@ -143,6 +92,12 @@ proxies:
   type: vless
   udp: true
   uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+- name: 🇭🇰 香港 12
+  password: b0917015b656b3dd2286b5633af0c5c1
+  port: 50160
+  server: 31.57.248.176
+  skip-cert-verify: true
+  type: hysteria2
 - name: 🇯🇵 日本 01
   type: ss
   server: 8.216.17.189
@@ -155,6 +110,27 @@ proxies:
   tls: true
   type: http
 - name: 🇯🇵 日本 03
+  password: FuxeHy2_2026Pass
+  port: 443
+  server: oracle.fuxe-source.top
+  skip-cert-verify: true
+  sni: oracle.fuxe-source.top
+  type: hysteria2
+- name: 🇯🇵 日本 04
+  password: FuxeHy2_2026Pass
+  port: 443
+  server: 38.207.136.9
+  skip-cert-verify: true
+  sni: jp.fuxe-source.top
+  type: hysteria2
+- name: 🇯🇵 日本 05
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: 🇯🇵 日本 06
   password: UX82473651
   port: 443
   server: logical-kodiak.otter826.click
@@ -162,8 +138,16 @@ proxies:
   sni: logical-kodiak.otter826.click
   type: trojan
   udp: true
-- name: 🇯🇵 日本 04
-  client-fingerprint: chrome
+- name: 🇯🇵 日本 07
+  password: UX82473651
+  port: 443
+  server: 94.177.131.173
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 08
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
   network: tcp
   port: 443
@@ -176,23 +160,44 @@ proxies:
   type: vless
   udp: true
   uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-- name: 🇯🇵 日本 05
-  client-fingerprint: firefox
+- name: 🇯🇵 日本 09
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
-  network: tcp
+  network: raw
   port: 443
   reality-opts:
-    public-key: EBUEGanSWZvGrqoeqOaX4M-2K1mf-UU6iPizhSfYnBc
-    short-id: 518e5beb
-  server: vl.026.node-for-bigairport.com
-  servername: ap-northeast-1.console.aws.amazon.com
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-- name: 🇯🇵 日本 06
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+- name: 🇯🇵 日本 10
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
+  port: 16888
+  server: 8.209.253.145
+  skip-cert-verify: true
+  sni: 8.209.253.145
+  type: hysteria2
+- name: 🇯🇵 日本 11
+  password: FuxeHy2_2026Pass
+  port: 443
+  server: 161.33.138.243
+  skip-cert-verify: false
+  sni: oracle.fuxe-source.top
+  type: hysteria2
+- name: 🇯🇵 日本 12
+  cipher: aes-256-cfb
+  password: amazonskr05
+  port: 443
+  server: 13.114.133.3
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 13
   client-fingerprint: random
-  network: tcp
+  network: raw
   port: 13779
   reality-opts:
     public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
@@ -203,62 +208,14 @@ proxies:
   type: vless
   udp: true
   uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
-- name: 🇯🇵 日本 07
-  password: FuxeHy2_2026Pass
+- name: 🇯🇵 日本 14
+  cipher: aes-256-cfb
+  password: amazonskr05
   port: 443
-  server: oracle.fuxe-source.top
-  skip-cert-verify: false
-  sni: oracle.fuxe-source.top
-  type: hysteria2
-- name: 🇯🇵 日本 08
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
-  type: trojan
+  server: 13.231.222.151
+  type: ss
   udp: true
-- name: 🇯🇵 日本 09
-  network: ws
-  port: 443
-  server: 45.135.235.255
-  servername: worker3.mepepek404.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: d9ce74bb-c0da-4865-80d3-32fedb7e2829
-- name: 🇯🇵 日本 10
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: VL5j9kQhFLzOJPGFe-E9Oa7ltcsv5ist9T5b8S4ePxQ
-    short-id: 1d9611f4d99ed34f
-  server: vl.001.node-for-bigairport.com
-  servername: ap-northeast-1.console.aws.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-- name: 🇯🇵 日本 11
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 12356
-  server: 168.110.21.56
-  type: vmess
-  udp: true
-  uuid: 1e13233d-cffb-4674-b691-31e27e9a50b4
-- name: 🇯🇵 日本 12
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria2
-- name: 🇯🇵 日本 13
+- name: 🇯🇵 日本 15
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   network: tcp
@@ -272,8 +229,8 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- name: 🇯🇵 日本 14
-  client-fingerprint: edge
+- name: 🇯🇵 日本 16
+  client-fingerprint: ios
   network: tcp
   port: 2053
   reality-opts:
@@ -285,76 +242,20 @@ proxies:
   type: vless
   udp: true
   uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-- name: 🇯🇵 日本 15
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: fmq8UYJg9tSSlfYHBCcd1AFQC2mwpH5woKqVKQWQGRE
-    short-id: c6e648630b89
-  server: wokgdap4.509821.xyz
-  servername: www.hoyoverse.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 708865d4-2268-4350-9403-6f8451a03225
-- name: 🇯🇵 日本 16
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: 38.207.136.9
-  skip-cert-verify: true
-  sni: jp.fuxe-source.top
-  type: hysteria2
 - name: 🇯🇵 日本 17
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 4HZZqGDCDJjzijtx-kXzKA6VcQZAa1pTls-hbZNcB2g
-    short-id: 519e25623fd30d58
-  server: 172.233.72.126
-  servername: amp-api-edge.apps.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d17e65ea-7ba6-4918-9e51-2fddbcaa0005
-- name: 🇯🇵 日本 18
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 129.225.181.46
-  type: hysteria2
-- name: 🇯🇵 日本 19
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.8.84
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 20
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.8.0
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 21
   client-fingerprint: chrome
   network: ws
   port: 443
   reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  server: 139.162.91.182
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  server: 172.105.197.24
   servername: itunes.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-- name: 🇯🇵 日本 22
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+- name: 🇯🇵 日本 18
   alterId: 0
   cipher: auto
   network: ws
@@ -363,126 +264,50 @@ proxies:
   type: vmess
   udp: true
   uuid: e0856508-d693-450a-a099-455091dc4f25
-- name: 🇯🇵 日本 23
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.9.41
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 24
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
+- name: 🇯🇵 日本 19
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: 8.211.175.236
+  type: hysteria2
+- name: 🇯🇵 日本 20
+  cipher: aes-256-cfb
+  password: amazonskr05
   port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  server: 116.206.93.33
-  servername: www.apple.com
-  tls: true
-  type: vless
+  server: 43.206.212.100
+  type: ss
   udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- name: 🇯🇵 日本 25
+- name: 🇯🇵 日本 21
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: 8.209.197.190
+  server: 47.91.18.202
   type: ss
   udp: true
-- name: 🇯🇵 日本 26
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.209.198.176
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 27
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.9.190
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 28
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 47.91.29.60
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 29
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 30
-  network: tcp
-  port: 18459
-  server: 168.110.21.56
-  type: vless
-  udp: true
-  uuid: 80722998-35e6-4f2f-9ccb-849f93af42d2
-- name: 🇯🇵 日本 31
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 32
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.209.196.11
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 33
+- name: 🇯🇵 日本 22
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
   port: 53758
   server: jpa.123069.xyz
   type: ss
   udp: true
-- name: 🇯🇵 日本 34
+- name: 🇯🇵 日本 23
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: 8.216.8.185
+  server: 8.209.198.176
   type: ss
   udp: true
-- name: 🇯🇵 日本 35
+- name: 🇯🇵 日本 24
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
   server: 8.216.8.176
   type: ss
   udp: true
-- name: 🇯🇵 日本 36
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.10.204
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 37
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: b68f7194
-  server: 45.63.127.213
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-- name: 🇯🇵 日本 38
-  client-fingerprint: chrome
+- name: 🇯🇵 日本 25
+  client-fingerprint: safari
   flow: xtls-rprx-vision
   network: tcp
   port: 443
@@ -495,7 +320,84 @@ proxies:
   type: vless
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- name: 🇯🇵 日本 39
+- name: 🇯🇵 日本 26
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  server: 139.162.91.137
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+- name: 🇯🇵 日本 27
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  server: 139.162.91.247
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+- name: 🇯🇵 日本 28
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.9.41
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 29
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 80
+  server: 168.138.43.75
+  type: vmess
+  udp: true
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+- name: 🇯🇵 日本 30
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.209.197.190
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 31
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.8.0
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 32
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.9.190
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 33
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.5.230
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 34
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 47.91.29.60
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 35
   client-fingerprint: chrome
   network: ws
   port: 443
@@ -508,37 +410,35 @@ proxies:
   type: vless
   udp: true
   uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
-- name: 🇯🇵 日本 40
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-- name: 🇯🇵 日本 41
+- name: 🇯🇵 日本 36
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: 8.216.17.52
+  server: 47.74.0.207
   type: ss
   udp: true
-- name: 🇯🇵 日本 42
+- name: 🇯🇵 日本 37
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.3.83
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 38
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 39
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
   server: 8.209.221.90
   type: ss
   udp: true
-- name: 🇯🇵 日本 43
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 47.91.15.175
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 44
+- name: 🇯🇵 日本 40
   client-fingerprint: chrome
   network: ws
   port: 443
@@ -551,42 +451,7 @@ proxies:
   type: vless
   udp: true
   uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-- name: 🇯🇵 日本 45
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 46
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.209.221.183
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 47
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 47.245.42.226
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 48
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.211.174.191
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 49
-  cipher: aes-256-gcm
-  password: '123456'
-  port: 5555
-  server: 8.216.0.168
-  type: ss
-  udp: true
-- name: 🇯🇵 日本 50
+- name: 🇯🇵 日本 41
   client-fingerprint: chrome
   network: ws
   port: 443
@@ -599,90 +464,149 @@ proxies:
   type: vless
   udp: true
   uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-- name: 🇯🇵 日本 51
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  port: 16888
-  server: 8.209.253.145
-  skip-cert-verify: true
-  sni: 8.209.253.145
-  type: hysteria2
-- name: 🇯🇵 日本 52
+- name: 🇯🇵 日本 42
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.11.25
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 43
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
   server: 8.209.249.205
   type: ss
   udp: true
+- name: 🇯🇵 日本 44
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 47.74.40.243
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 45
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 47.91.31.150
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 46
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 47
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.209.196.11
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 48
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 47.74.17.125
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 49
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 50
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.18.139
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 51
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  server: 45.63.127.213
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+- name: 🇯🇵 日本 52
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.3.160
+  type: ss
+  udp: true
 - name: 🇯🇵 日本 53
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: 47.74.24.29
+  server: 8.209.222.150
   type: ss
   udp: true
 - name: 🇯🇵 日本 54
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: 47.91.2.13
+  server: 8.216.10.204
   type: ss
   udp: true
 - name: 🇯🇵 日本 55
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  server: 38.207.136.179
-  servername: www.apple.com
-  tls: true
-  type: vless
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 47.245.54.15
+  type: ss
   udp: true
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
 - name: 🇯🇵 日本 56
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: 8.211.131.30
+  server: 47.245.42.226
   type: ss
   udp: true
 - name: 🇯🇵 日本 57
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: 8.216.9.142
+  server: 8.216.9.151
   type: ss
   udp: true
 - name: 🇯🇵 日本 58
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: leviko-jp7459.shopingggg.ir
+  server: 8.216.18.170
   type: ss
   udp: true
 - name: 🇯🇵 日本 59
   cipher: aes-256-gcm
   password: '123456'
   port: 5555
-  server: 47.91.16.50
+  server: 47.74.27.11
   type: ss
   udp: true
 - name: 🇯🇵 日本 60
-  network: ws
-  port: 8441
-  server: 45.77.241.190
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
+  type: ss
   udp: true
-  uuid: 54f89a61-2837-48c7-95ea-24b7c24b4b03
 - name: 🇯🇵 日本 61
   network: ws
   port: 443
-  server: 162.159.128.113
+  server: 104.21.6.186
   servername: jp3.yohototo.top
   skip-cert-verify: false
   tls: true
@@ -696,6 +620,27 @@ proxies:
   skip-cert-verify: true
   sni: bing.com
   type: hysteria2
+- name: 🇯🇵 日本 63
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 64
+  cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 47.245.32.129
+  type: ss
+  udp: true
+- name: 🇯🇵 日本 65
+  network: tcp
+  port: 18457
+  server: 168.110.21.56
+  type: vless
+  udp: true
+  uuid: 6b486cc9-9f5a-43cf-a707-798a25845e19
 - name: 🇹🇼 台湾 01
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
@@ -713,23 +658,23 @@ proxies:
 - name: 🇹🇼 台湾 03
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: vpn-tw-002.fastervpn.world
+  server: 103.115.109.49
   skip-cert-verify: true
-  sni: t.me
+  sni: https
   type: hysteria2
 - name: 🇹🇼 台湾 04
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 103.115.109.49
+  server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-  sni: 'off'
+  sni: t.me
   type: hysteria2
 - name: 🇹🇼 台湾 05
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 160.187.100.109
   skip-cert-verify: true
-  sni: vpn-tw-002.fastervpn.world
+  sni: 127.0.0.1
   type: hysteria2
 - name: 🇸🇬 新加坡 01
   password: x
@@ -739,24 +684,9 @@ proxies:
   type: http
   username: 06H2VJ5R9054RIN1GB81QNMUJBQGLHNVM8TN7VJJQJ72H8EAEAF2536634
 - name: 🇸🇬 新加坡 02
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-sg9385.shopingggg.ir
-  type: ss
-  udp: true
-- name: 🇸🇬 新加坡 03
-  password: UX82473651
-  port: 443
-  server: 45.135.228.80
-  skip-cert-verify: true
-  sni: faithful-lemming.otter826.click
-  type: trojan
-  udp: true
-- name: 🇸🇬 新加坡 04
-  client-fingerprint: random
+  client-fingerprint: safari
   flow: xtls-rprx-vision
-  network: tcp
+  network: raw
   port: 443
   reality-opts:
     public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
@@ -767,21 +697,7 @@ proxies:
   type: vless
   udp: true
   uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-- name: 🇸🇬 新加坡 05
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  server: 163.128.99.186
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-- name: 🇸🇬 新加坡 06
+- name: 🇸🇬 新加坡 03
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   network: tcp
@@ -795,8 +711,22 @@ proxies:
   type: vless
   udp: true
   uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
-- name: 🇸🇬 新加坡 07
-  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 04
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+- name: 🇸🇬 新加坡 05
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   network: tcp
   port: 443
@@ -809,77 +739,37 @@ proxies:
   type: vless
   udp: true
   uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+- name: 🇸🇬 新加坡 06
+  cipher: chacha20-ietf-poly1305
+  password: vuguVfag2Zt5GjVeOGAp4A
+  port: 1081
+  server: 172.237.73.233
+  type: ss
+  udp: true
+- name: 🇸🇬 新加坡 07
+  password: UX82473651
+  port: 443
+  server: 45.135.228.80
+  skip-cert-verify: true
+  sni: faithful-lemming.otter826.click
+  type: trojan
+  udp: true
 - name: 🇸🇬 新加坡 08
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: Htx9Re2gBblCZqaCrR1JRhoF8Rrb65Sr55mv1tvtLk8
-    short-id: 9e55e3e90b846539
-  server: 38.180.107.86
-  servername: sg1.nfnpx.online
-  tls: true
-  type: vless
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.73
+  type: ss
   udp: true
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
 - name: 🇸🇬 新加坡 09
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 47.129.229.166
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.1.186.73
+  type: ss
+  udp: true
 - name: 🇸🇬 新加坡 10
-  client-fingerprint: firefox
-  network: tcp
-  port: 21001
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: a51c3ccb2320024a
-  server: 103.106.229.177
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-- name: 🇸🇬 新加坡 11
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 149.88.107.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇸🇬 新加坡 12
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 149.88.23.207
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- name: 🇸🇬 新加坡 13
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.4
-  type: ss
-  udp: true
-- name: 🇸🇬 新加坡 14
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.235.240
-  type: ss
-  udp: true
-- name: 🇸🇬 新加坡 15
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   network: tcp
   port: 52014
@@ -892,21 +782,71 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇸🇬 新加坡 16
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
+- name: 🇸🇬 新加坡 11
+  alterId: 0
+  cipher: auto
   network: tcp
-  port: 443
+  port: 18000
+  server: 149.88.23.202
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: 🇸🇬 新加坡 12
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 149.88.23.207
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: 🇸🇬 新加坡 13
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 149.88.107.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇬 新加坡 14
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.199.172.224
+  type: ss
+  udp: true
+- name: 🇸🇬 新加坡 15
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+  udp: true
+- name: 🇸🇬 新加坡 16
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.1.186.132
+  type: ss
+  udp: true
+- name: 🇸🇬 新加坡 17
+  client-fingerprint: firefox
+  network: tcp
+  port: 21001
   reality-opts:
-    public-key: D3a_NnikQ-57lNkBoJfq1KriMbG_GHHZi6Vj_LXdYVA
-    short-id: d796e1154e
-  server: vl.028.node-for-bigairport.com
-  servername: ap-southeast-1.console.aws.amazon.com
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: a51c3ccb2320024a
+  server: 103.106.229.177
+  servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-- name: 🇸🇬 新加坡 17
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+- name: 🇸🇬 新加坡 18
   client-fingerprint: random
   network: tcp
   port: 21002
@@ -919,50 +859,33 @@ proxies:
   type: vless
   udp: true
   uuid: 67952583-8572-42e1-943d-0602794f885b
-- name: 🇸🇬 新加坡 18
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-  server: 47.129.229.166
-  servername: fdmanager.aero
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: 🇸🇬 新加坡 19
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 149.88.23.202
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
 - name: 🇸🇬 新加坡 20
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 32541
-  reality-opts:
-    public-key: GILOXPoeqQSp7hRGm0SPkgt0nu39h2sROC1NKo4GNj8
-    short-id: 8a01f2f8c1cf5cec
-  server: wokgdap4.509821.xyz
-  servername: www.hoyoverse.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 708865d4-2268-4350-9403-6f8451a03225
-- name: 🇸🇬 新加坡 21
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.122
   type: ss
   udp: true
+- name: 🇸🇬 新加坡 21
+  client-fingerprint: firefox
+  network: tcp
+  port: 21004
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  server: 103.106.229.177
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
 - name: 🇸🇬 新加坡 22
   client-fingerprint: random
   network: tcp
@@ -977,13 +900,6 @@ proxies:
   udp: true
   uuid: 67952583-8572-42e1-943d-0602794f885b
 - name: 🇸🇬 新加坡 23
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.1.186.132
-  type: ss
-  udp: true
-- name: 🇸🇬 新加坡 24
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   network: tcp
@@ -997,41 +913,28 @@ proxies:
   type: vless
   udp: true
   uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-- name: 🇸🇬 新加坡 25
-  client-fingerprint: random
-  network: tcp
-  port: 21004
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
-  server: 103.106.229.177
-  servername: www.cloudflare.com
-  tls: true
+- name: 🇸🇬 新加坡 24
+  network: ws
+  port: 8080
+  server: 172.67.75.172
   type: vless
   udp: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 新加坡 25
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.240
+  type: ss
+  udp: true
 - name: 🇸🇬 新加坡 26
-  password: f87376e17da040ed04c9665ce8972930
-  port: 50160
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.236
+  type: ss
+  udp: true
 - name: 🇸🇬 新加坡 27
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.199.172.224
-  type: ss
-  udp: true
-- name: 🇸🇬 新加坡 28
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.45
-  type: ss
-  udp: true
-- name: 🇸🇬 新加坡 29
   client-fingerprint: safari
   flow: xtls-rprx-vision
   network: tcp
@@ -1045,72 +948,62 @@ proxies:
   type: vless
   udp: true
   uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-- name: 🇸🇬 新加坡 30
-  network: ws
+- name: 🇸🇬 新加坡 28
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
   port: 443
-  server: 188.114.98.0
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
+  reality-opts:
+    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
+    short-id: c11a9913
+  server: 119.12.172.195
+  servername: dl.google.com
   tls: true
   type: vless
   udp: true
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-- name: 🇸🇬 新加坡 31
-  network: ws
-  port: 8080
-  server: 104.26.12.54
-  type: vless
+  uuid: 1235431b-b6b8-4add-bff4-a6d71bcc4d71
+- name: 🇸🇬 新加坡 29
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
   udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 新加坡 32
+- name: 🇸🇬 新加坡 30
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.45
+  type: ss
+  udp: true
+- name: 🇸🇬 新加坡 31
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   port: 14384
   server: 129.150.59.74
   type: ss
   udp: true
-- name: 🇸🇬 新加坡 33
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: 443
-  server: 13.212.215.138
-  skip-cert-verify: true
-  sni: vpn-sg-001.fastervpn.world
-  type: hysteria2
-- name: 🇸🇬 新加坡 34
+- name: 🇸🇬 新加坡 32
   network: ws
   port: 8080
   server: support.zoom.us
   type: vless
   udp: true
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 新加坡 35
-  network: ws
-  port: 8080
-  server: 104.26.13.31
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 新加坡 36
-  network: ws
-  port: 8080
-  server: 104.18.32.47
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 新加坡 37
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  skip-cert-verify: false
-  sni: app.streamru30.net
-  type: hysteria2
-- name: 🇸🇬 新加坡 38
+- name: 🇸🇬 新加坡 33
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 13.212.58.68
   skip-cert-verify: true
   sni: vpn-sg-001.fastervpn.world
   type: hysteria2
+- name: 🇸🇬 新加坡 34
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+  udp: true
 - name: 🇰🇷 韩国 01
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -1119,84 +1012,86 @@ proxies:
   password: x
   tls: true
 - name: 🇰🇷 韩国 02
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg
-    short-id: 7a633511
-  server: vl.027.node-for-bigairport.com
-  servername: ap-northeast-2.console.aws.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-- name: 🇰🇷 韩国 03
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- name: 🇰🇷 韩国 04
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
-  type: hysteria2
-- name: 🇰🇷 韩国 05
   network: ws
   port: 25555
   server: 152.69.226.63
   type: vless
   udp: true
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+- name: 🇰🇷 韩国 03
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  server: 203.227.191.97
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+- name: 🇰🇷 韩国 04
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: 🇰🇷 韩国 05
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
 - name: 🇰🇷 韩国 06
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  port: 50160
+  server: 152.67.200.82
+  skip-cert-verify: true
+  sni: css.rbxcdn.com
+  type: hysteria2
+- name: 🇰🇷 韩国 07
+  cipher: aes-256-cfb
+  password: amazonskr05
+  port: 443
+  server: 3.38.108.70
+  type: ss
+  udp: true
+- name: 🇰🇷 韩国 08
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152-69-231-175.liao.kdns.fr
+  skip-cert-verify: true
+  sni: 152-69-231-175.liao.kdns.fr
+  type: hysteria2
+- name: 🇰🇷 韩国 09
   cipher: aes-256-cfb
   password: 1234!@#$
   port: 1774
   server: 49.254.204.133
   type: ss
   udp: true
-- name: 🇰🇷 韩国 07
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-- name: 🇰🇷 韩国 08
+- name: 🇰🇷 韩国 10
   password: 1beb216e3f60aea9555dae60d219a5ca
   port: 50160
   server: 152.69.231.175
   skip-cert-verify: true
-  sni: 152.69.231.175
-  type: hysteria2
-- name: 🇰🇷 韩国 09
-  cipher: aes-256-gcm
-  password: NekoClaudeKorean2026!
-  port: 8388
-  server: 203.236.144.48
-  type: ss
-  udp: true
-- name: 🇰🇷 韩国 10
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152-69-231-175.liao.kdns.fr
-  skip-cert-verify: true
-  sni: 127.0.0.1
+  sni: 'off'
   type: hysteria2
 - name: 🇰🇷 韩国 11
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.180.151.71
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 800
+  server: 129.154.61.196
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
 - name: 🇰🇷 韩国 12
-  client-fingerprint: edge
+  client-fingerprint: safari
   network: tcp
   port: 2053
   reality-opts:
@@ -1208,29 +1103,6 @@ proxies:
   type: vless
   udp: true
   uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-- name: 🇰🇷 韩国 13
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 800
-  server: 129.154.61.196
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-- name: 🇰🇷 韩国 14
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-  server: 54.180.151.71
-  servername: 0l2d4.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: 🇹🇭 泰国 01
   password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
@@ -2166,9 +2038,6 @@ proxy-groups:
   - 🇭🇰 香港 10
   - 🇭🇰 香港 11
   - 🇭🇰 香港 12
-  - 🇭🇰 香港 13
-  - 🇭🇰 香港 14
-  - 🇭🇰 香港 15
   - 🇯🇵 日本 01
   - 🇯🇵 日本 02
   - 🇯🇵 日本 03
@@ -2231,6 +2100,9 @@ proxy-groups:
   - 🇯🇵 日本 60
   - 🇯🇵 日本 61
   - 🇯🇵 日本 62
+  - 🇯🇵 日本 63
+  - 🇯🇵 日本 64
+  - 🇯🇵 日本 65
   - 🇹🇼 台湾 01
   - 🇹🇼 台湾 02
   - 🇹🇼 台湾 03
@@ -2270,10 +2142,6 @@ proxy-groups:
   - 🇸🇬 新加坡 32
   - 🇸🇬 新加坡 33
   - 🇸🇬 新加坡 34
-  - 🇸🇬 新加坡 35
-  - 🇸🇬 新加坡 36
-  - 🇸🇬 新加坡 37
-  - 🇸🇬 新加坡 38
   - 🇰🇷 韩国 01
   - 🇰🇷 韩国 02
   - 🇰🇷 韩国 03
@@ -2286,8 +2154,6 @@ proxy-groups:
   - 🇰🇷 韩国 10
   - 🇰🇷 韩国 11
   - 🇰🇷 韩国 12
-  - 🇰🇷 韩国 13
-  - 🇰🇷 韩国 14
   - 🇹🇭 泰国 01
   - 🇹🇭 泰国 02
   - 🇹🇭 泰国 03
@@ -2415,9 +2281,6 @@ proxy-groups:
   - 🇭🇰 香港 10
   - 🇭🇰 香港 11
   - 🇭🇰 香港 12
-  - 🇭🇰 香港 13
-  - 🇭🇰 香港 14
-  - 🇭🇰 香港 15
   - 🇯🇵 日本 01
   - 🇯🇵 日本 02
   - 🇯🇵 日本 03
@@ -2480,6 +2343,9 @@ proxy-groups:
   - 🇯🇵 日本 60
   - 🇯🇵 日本 61
   - 🇯🇵 日本 62
+  - 🇯🇵 日本 63
+  - 🇯🇵 日本 64
+  - 🇯🇵 日本 65
   - 🇹🇼 台湾 01
   - 🇹🇼 台湾 02
   - 🇹🇼 台湾 03
@@ -2519,10 +2385,6 @@ proxy-groups:
   - 🇸🇬 新加坡 32
   - 🇸🇬 新加坡 33
   - 🇸🇬 新加坡 34
-  - 🇸🇬 新加坡 35
-  - 🇸🇬 新加坡 36
-  - 🇸🇬 新加坡 37
-  - 🇸🇬 新加坡 38
   - 🇰🇷 韩国 01
   - 🇰🇷 韩国 02
   - 🇰🇷 韩国 03
@@ -2535,8 +2397,6 @@ proxy-groups:
   - 🇰🇷 韩国 10
   - 🇰🇷 韩国 11
   - 🇰🇷 韩国 12
-  - 🇰🇷 韩国 13
-  - 🇰🇷 韩国 14
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
