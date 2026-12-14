@@ -6,7 +6,7 @@
       --out cleaned.yaml
 source 格式: [强制国家代码=]URL或本地文件路径。无代码时从原节点名识别国家。
 """
-import argparse, json, re, sys, urllib.request
+import argparse, base64, json, re, sys, urllib.parse, urllib.request
 from collections import Counter, OrderedDict
 import yaml
 
@@ -67,6 +67,100 @@ def detect(name):
         if tok in ZH: return tok
     return None
 
+def _b64(s):
+    s = s.strip().replace("-", "+").replace("_", "/")
+    return base64.b64decode(s + "=" * (-len(s) % 4))
+
+def _transport(p, net, host, path):
+    net = (net or "tcp").lower()
+    if net in ("ws", "websocket"):
+        p["network"] = "ws"
+        opts = {}
+        if path: opts["path"] = path
+        if host: opts["headers"] = {"Host": host}
+        if opts: p["ws-opts"] = opts
+    elif net == "grpc":
+        p["network"] = "grpc"
+        if path: p["grpc-opts"] = {"grpc-service-name": path.lstrip("/")}
+    elif net in ("h2", "http"):
+        p["network"] = "h2"
+        opts = {}
+        if path: opts["path"] = path
+        if host: opts["host"] = [host]
+        if opts: p["h2-opts"] = opts
+    elif net == "xhttp":
+        p["network"] = "xhttp"
+        opts = {}
+        if path: opts["path"] = path
+        if host: opts["host"] = host
+        if opts: p["xhttp-opts"] = opts
+    return p
+
+def parse_share_link(line):
+    """把 vmess/vless/trojan/ss/hysteria2 分享链接转成 Clash proxy dict。"""
+    line = line.strip()
+    if "://" not in line: return None
+    scheme = line.split("://", 1)[0].lower()
+    try:
+        if scheme == "vmess":
+            d = json.loads(_b64(line[8:]).decode("utf-8", "replace"))
+            p = {"name": d.get("ps", ""), "type": "vmess", "server": d.get("add"),
+                 "port": int(d.get("port") or 443), "uuid": d.get("id"),
+                 "alterId": int(d.get("aid") or 0), "cipher": d.get("scy") or "auto",
+                 "udp": True}
+            if str(d.get("tls", "")).lower() in ("tls", "true", "1"):
+                p["tls"] = True
+                if d.get("sni"): p["servername"] = d["sni"]
+            return _transport(p, d.get("net"), d.get("host"), d.get("path"))
+        u = urllib.parse.urlparse(line)
+        q = dict(urllib.parse.parse_qsl(u.query))
+        name = urllib.parse.unquote(u.fragment or "")
+        server, port = u.hostname, u.port or 443
+        if scheme == "vless":
+            p = {"name": name, "type": "vless", "server": server, "port": port,
+                 "uuid": urllib.parse.unquote(u.username or ""), "udp": True}
+            if q.get("flow"): p["flow"] = q["flow"]
+            sec = (q.get("security") or "").lower()
+            if sec in ("tls", "reality"):
+                p["tls"] = True
+                if q.get("sni"): p["servername"] = q["sni"]
+                if q.get("fp") and q["fp"] != "unsafe":
+                    p["client-fingerprint"] = q["fp"]
+                if q.get("alpn"): p["alpn"] = q["alpn"].split(",")
+                if sec == "reality" and q.get("pbk"):
+                    p["reality-opts"] = {"public-key": q["pbk"],
+                                         "short-id": q.get("sid", "")}
+            return _transport(p, q.get("type"), q.get("host"), q.get("path"))
+        if scheme == "trojan":
+            p = {"name": name, "type": "trojan", "server": server, "port": port,
+                 "password": urllib.parse.unquote(u.username or ""), "udp": True}
+            if q.get("sni"): p["sni"] = q["sni"]
+            if q.get("alpn"): p["alpn"] = q["alpn"].split(",")
+            if q.get("allowInsecure") in ("1", "true"):
+                p["skip-cert-verify"] = True
+            return _transport(p, q.get("type"), q.get("host"), q.get("path"))
+        if scheme == "ss":
+            userinfo = urllib.parse.unquote(u.username or "")
+            if ":" not in userinfo:
+                userinfo = _b64(userinfo).decode("utf-8", "replace")
+            method, _, password = userinfo.partition(":")
+            if u.password:
+                password = urllib.parse.unquote(u.password)
+            return {"name": name, "type": "ss", "server": server, "port": port,
+                    "cipher": method, "password": password, "udp": True}
+        if scheme in ("hysteria2", "hy2"):
+            p = {"name": name, "type": "hysteria2", "server": server, "port": port,
+                 "password": urllib.parse.unquote(u.username or "")}
+            if q.get("sni"): p["sni"] = q["sni"]
+            if q.get("insecure") in ("1", "true"): p["skip-cert-verify"] = True
+            if q.get("obfs"):
+                p["obfs"] = q["obfs"]
+                if q.get("obfs-password"): p["obfs-password"] = q["obfs-password"]
+            return p
+    except Exception:
+        return None
+    return None
+
 def load(src):
     if src.startswith("http://") or src.startswith("https://"):
         req = urllib.request.Request(src, headers={"User-Agent":"Mozilla/5.0"})
@@ -74,6 +168,18 @@ def load(src):
             text = r.read().decode("utf-8", "replace")
     else:
         text = open(src, encoding="utf-8").read()
+    lines = [l.strip() for l in text.splitlines() if l.strip()]
+    # 分享链接列表（每行一条 vmess:// 等），或整段 base64
+    if lines and all("://" in l for l in lines[:5]):
+        return [p for p in (parse_share_link(l) for l in lines) if p]
+    if lines and len(lines) == 1 and re.fullmatch(r"[A-Za-z0-9+/=_-]+", lines[0]):
+        try:
+            decoded = _b64(lines[0]).decode("utf-8", "replace")
+            dl = [l.strip() for l in decoded.splitlines() if l.strip()]
+            if dl and all("://" in l for l in dl[:5]):
+                return [p for p in (parse_share_link(l) for l in dl) if p]
+        except Exception:
+            pass
     data = yaml.safe_load(text) or {}
     return data.get("proxies") or []
 
