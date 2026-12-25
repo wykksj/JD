@@ -12,7 +12,7 @@
 | passionsu-su/free-nodes（国内优选） | `https://raw.githubusercontent.com/wykksj/JD/main/passionsu.yaml` |
 | Au1rxx/free-vpn-subscriptions（港/日/台/新/韩） | `https://raw.githubusercontent.com/wykksj/JD/main/au1rxx.yaml` |
 | nodesradar/nodesradar-zh | `https://raw.githubusercontent.com/wykksj/JD/main/nodesradar.yaml` |
-| lemonnova/free-clash-nodes（亚洲，Google 真连接复测；2026-12-24 07:44 北京时间复核） | `https://raw.githubusercontent.com/wykksj/JD/main/lemonnova.yaml` |
+| lemonnova/free-clash-nodes（亚洲，Google 真连接复测；2026-12-25 北京时间复核） | `https://raw.githubusercontent.com/wykksj/JD/main/lemonnova.yaml` |
 | zhuhaiuk/free-nodes（每小时更新） | `https://raw.githubusercontent.com/wykksj/JD/main/zhuhai.yaml` |
 
 大陆直连 raw 失败时用 jsDelivr 镜像（可能有缓存延迟），把

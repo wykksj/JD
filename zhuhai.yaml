@@ -5,178 +5,292 @@ log-level: info
 ipv6: false
 proxies:
 - name: 🇭🇰 香港 01
-  type: http
-  server: 202.85.53.25
-  port: 443
-  tls: true
-  sni: 202.85.53.25
-  skip-cert-verify: true
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
 - name: 🇭🇰 香港 02
-  type: http
-  server: 151.242.183.28
-  port: 443
-  tls: true
-  skip-cert-verify: true
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
 - name: 🇯🇵 日本 01
-  type: http
-  server: fan.571589.xyz
+  type: vless
+  server: 172.105.197.24
   port: 443
-  username: 'null'
-  password: 'null'
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
   tls: true
-  sni: fan.571589.xyz
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
 - name: 🇯🇵 日本 02
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
+  type: vless
+  server: time.is
   port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
   tls: true
-- name: 🇯🇵 日本 03
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇹🇼 台湾
   type: anytls
-  server: er8u54dh.df6h451rh.xin
+  server: a54ge.df6h451rh.xin
   port: 443
-  password: 2902c46c8493
+  password: 0324fbc29561
   udp: true
-  sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡
-  type: http
-  server: 38.55.192.122
-  port: 443
-  tls: true
-  sni: 38.55.192.122
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 01
+- name: 🇸🇬 新加坡 01
   type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: T2clM0QlM0Q6
+  server: 66.80.2.252
+  port: 62000
+  username: usereb7d
+  password: c0a34a
+- name: 🇸🇬 新加坡 02
+  type: vless
+  server: xx.jimobenpao.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇰🇷 韩国 01
+  type: vless
+  server: 2606:4700:83ba::61ca:b5b4
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇰🇷 韩国 02
   type: socks5
   server: 121.169.46.116
   port: 1090
-  username: Og%3D%3D
-  password: Og%3D%3D
+  username: VDJjbE0wUWxNMFE2Og==
 - name: 🇹🇭 泰国 01
   type: socks5
-  server: 151.246.108.99
-  port: 42000
-  username: h87527jJ
-  password: fAgE2jqK
+  server: 87.84.49.140
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
 - name: 🇹🇭 泰国 02
   type: socks5
-  server: 103.14.164.126
+  server: 82.47.152.44
   port: 42000
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 🇮🇩 印度尼西亚 01
+  username: userLjVB
+  password: Ks4Iab43
+- name: 🇹🇭 泰国 03
   type: socks5
-  server: 202.155.99.119
-  port: 62000
-  username: gebHTLF6
-  password: APJ7RmY9
-- name: 🇮🇩 印度尼西亚 02
-  type: http
-  server: 103.86.117.202
+  server: 151.246.109.158
+  port: 42000
+  username: AJ3d9gJw
+  password: 1pB7HV6u
+- name: 🇹🇭 泰国 04
+  type: vless
+  server: 119.59.98.52
   port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  udp: true
+  network: tcp
   tls: true
-  skip-cert-verify: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+    short-id: a6d88500078b6e0e
 - name: 🇺🇸 美国 01
   type: http
-  server: 47.90.206.169
-  port: 7615
+  server: 198.44.141.27
+  port: 9443
   tls: true
   skip-cert-verify: true
 - name: 🇺🇸 美国 02
   type: http
-  server: fan.365747.xyz
-  port: 443
+  server: 138.199.35.206
+  port: 9002
   username: 'null'
-  password: 'null'
+  password: None
   tls: true
+  skip-cert-verify: true
 - name: 🇺🇸 美国 03
   type: http
-  server: 172.64.68.89
+  server: 137.175.22.52
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
+  sni: 137.175.22.52
   skip-cert-verify: true
 - name: 🇺🇸 美国 04
   type: http
-  server: 138.199.35.212
+  server: 138.199.35.196
   port: 9002
   tls: true
-  sni: 138.199.35.212
   skip-cert-verify: true
 - name: 🇺🇸 美国 05
   type: http
-  server: 137.175.22.84
-  port: 443
+  server: 138.199.35.200
+  port: 9002
   tls: true
-  sni: 137.175.22.84
   skip-cert-verify: true
 - name: 🇺🇸 美国 06
-  type: http
-  server: 181.215.52.16
-  port: 9443
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 07
-  type: http
-  server: 173.42.49.102
-  port: 8090
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 美国 08
-  type: http
-  server: 173.42.49.102
-  port: 8090
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 173.42.49.102
-  skip-cert-verify: true
-- name: 🇺🇸 美国 09
-  type: anytls
-  server: noded16.gykisjdcth.top
-  port: 10022
-  password: b1685d32-6be0-4274-9625-323109811173
-  udp: true
-  sni: noded16.gykisjdcth.top
-- name: 🇩🇪 德国 01
   type: vless
-  server: 170.62.194.103
+  server: 104.17.187.57
   port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇺🇸 美国 07
+  type: vless
+  server: 104.17.205.68
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇺🇸 美国 08
+  type: vless
+  server: 45.43.206.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: anytype.io
-  skip-cert-verify: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国 09
+  type: vless
+  server: 108.181.14.35
+  port: 443
+  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-- name: 🇩🇪 德国 02
-  type: http
-  server: 158.173.154.3
-  port: 9002
-  username: 'null'
-  password: 'null'
+    public-key: grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg
+    short-id: f31e089fd01a4285
+- name: 🇺🇸 美国 10
+  type: vless
+  server: 188.208.49.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  sni: 158.173.154.3
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 美国 11
+  type: vless
+  server: 140.174.60.5
+  port: 443
+  uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI
+    short-id: 203a26ad1f416a64
+- name: 🇺🇸 美国 12
+  type: vless
+  server: 216.106.176.112
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 德国 01
+  type: http
+  server: 167.172.172.190
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
   skip-cert-verify: true
-- name: 🇳🇱 荷兰
+- name: 🇩🇪 德国 02
+  type: vless
+  server: de-tube-02.wl-hub.stre4m.net
+  port: 443
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: 🇩🇪 德国 03
+  type: ss
+  server: 3.127.220.86
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇳🇱 荷兰 01
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  sni: 84.17.47.124
+  skip-cert-verify: true
+- name: 🇳🇱 荷兰 02
+  type: http
+  server: 84.17.47.148
+  port: 9002
+  tls: true
+  sni: 84.17.47.148
+  skip-cert-verify: true
+- name: 🇳🇱 荷兰 03
   type: http
   server: 84.17.47.148
   port: 9002
@@ -184,32 +298,48 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: 🇱🇺 卢森堡
+- name: 🇳🇱 荷兰 04
   type: http
-  server: 185.221.132.226
+  server: 84.17.47.126
+  port: 9002
+  tls: true
+  sni: 84.17.47.126
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 01
+  type: http
+  server: 3.99.110.253
   port: 443
   tls: true
-  sni: 185.221.132.226
   skip-cert-verify: true
-- name: 🇨🇱 智利
+- name: 🇨🇦 加拿大 02
   type: http
-  server: 149.88.104.225
-  port: 9443
+  server: 142.44.210.129
+  port: 443
   tls: true
+  sni: 142.44.210.129
   skip-cert-verify: true
-- name: 🇧🇦 波黑
+- name: 🇧🇷 巴西
   type: http
-  server: 185.164.35.16
-  port: 9443
+  server: 134.65.17.77
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: 🇱🇹 立陶宛
-  type: http
-  server: 185.82.92.225
+  type: vless
+  server: 84.32.215.27
   port: 443
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  sni: 185.82.92.225
-  skip-cert-verify: true
+  servername: lt.bvps.cloud
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
+    short-id: 8cb4b6e9719e
 proxy-groups:
 - name: 节点选择
   type: select
@@ -219,15 +349,15 @@ proxy-groups:
   - 🇭🇰 香港 02
   - 🇯🇵 日本 01
   - 🇯🇵 日本 02
-  - 🇯🇵 日本 03
   - 🇹🇼 台湾
-  - 🇸🇬 新加坡
+  - 🇸🇬 新加坡 01
+  - 🇸🇬 新加坡 02
   - 🇰🇷 韩国 01
   - 🇰🇷 韩国 02
   - 🇹🇭 泰国 01
   - 🇹🇭 泰国 02
-  - 🇮🇩 印度尼西亚 01
-  - 🇮🇩 印度尼西亚 02
+  - 🇹🇭 泰国 03
+  - 🇹🇭 泰国 04
   - 🇺🇸 美国 01
   - 🇺🇸 美国 02
   - 🇺🇸 美国 03
@@ -237,12 +367,19 @@ proxy-groups:
   - 🇺🇸 美国 07
   - 🇺🇸 美国 08
   - 🇺🇸 美国 09
+  - 🇺🇸 美国 10
+  - 🇺🇸 美国 11
+  - 🇺🇸 美国 12
   - 🇩🇪 德国 01
   - 🇩🇪 德国 02
-  - 🇳🇱 荷兰
-  - 🇱🇺 卢森堡
-  - 🇨🇱 智利
-  - 🇧🇦 波黑
+  - 🇩🇪 德国 03
+  - 🇳🇱 荷兰 01
+  - 🇳🇱 荷兰 02
+  - 🇳🇱 荷兰 03
+  - 🇳🇱 荷兰 04
+  - 🇨🇦 加拿大 01
+  - 🇨🇦 加拿大 02
+  - 🇧🇷 巴西
   - 🇱🇹 立陶宛
   - DIRECT
 - name: 自动选择
@@ -252,9 +389,9 @@ proxy-groups:
   - 🇭🇰 香港 02
   - 🇯🇵 日本 01
   - 🇯🇵 日本 02
-  - 🇯🇵 日本 03
   - 🇹🇼 台湾
-  - 🇸🇬 新加坡
+  - 🇸🇬 新加坡 01
+  - 🇸🇬 新加坡 02
   - 🇰🇷 韩国 01
   - 🇰🇷 韩国 02
   url: https://www.gstatic.com/generate_204
